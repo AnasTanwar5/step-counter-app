@@ -33,8 +33,8 @@ const CustomTabBar = ({ state, descriptors, navigation }: CustomTabBarProps) => 
                         };
 
                         let iconName = '';
-                        if (route.name === 'Water') {
-                            iconName = isFocused ? 'water' : 'water-outline';
+                        if (route.name === 'Steps') {
+                            iconName = isFocused ? 'footsteps' : 'footsteps-outline';
                         } else if (route.name === 'Stats') {
                             iconName = isFocused ? 'bar-chart' : 'bar-chart-outline';
                         }
@@ -113,7 +113,7 @@ const styles = StyleSheet.create({
         width: 40,
         height: 40,
         borderRadius: 12,
-        backgroundColor: '#007AFF',
+        backgroundColor: '#E86800',
         alignItems: 'center',
         justifyContent: 'center',
         marginRight: 10,

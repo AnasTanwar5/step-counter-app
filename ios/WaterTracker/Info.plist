@@ -51,6 +51,10 @@
 	</array>
 	<key>UIViewControllerBasedStatusBarAppearance</key>
 	<false/>
+	<key>NSHealthShareUsageDescription</key>
+	<string>This app reads your step count from Apple Health to show accurate walking progress.</string>
+	<key>NSHealthUpdateUsageDescription</key>
+	<string>This app does not write health data.</string>
 	<key>UIAppFonts</key>
 	<array>
 		<string>Ionicons.ttf</string>

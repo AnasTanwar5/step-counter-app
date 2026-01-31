@@ -2,9 +2,9 @@ import React from 'react';
 import { View, Text, StyleSheet, SafeAreaView, Image, TouchableOpacity } from 'react-native';
 
 const COLORS = {
-    background: '#F0F4F8',
-    primary: '#007AFF',
-    secondary: '#5AC8FA',
+    background: '#FAFAF7',
+    primary: '#FF7A00',
+    secondary: '#FFB703',
     textDark: '#1C1C1E',
     textLight: '#8E8E93',
     white: '#FFFFFF',
@@ -24,8 +24,8 @@ const ProfileScreen = () => {
                         source={require('../assets/avatar.png')}
                         style={styles.avatar}
                     />
-                    <Text style={styles.name}>Water Buddy</Text>
-                    <Text style={styles.goal}>Daily Goal: 8 Glasses</Text>
+                    <Text style={styles.name}>Step Buddy</Text>
+                    <Text style={styles.goal}>Daily Goal: 10,000 Steps</Text>
 
                     <TouchableOpacity style={styles.editButton}>
                         <Text style={styles.editButtonText}>Edit Profile</Text>

@@ -19,7 +19,7 @@ const App = () => {
           headerShown: false,
         }}
       >
-        <Tab.Screen name="Water" component={HomeScreen} />
+        <Tab.Screen name="Steps" component={HomeScreen} />
         <Tab.Screen name="Stats" component={StatsScreen} />
       </Tab.Navigator>
     </NavigationContainer>
